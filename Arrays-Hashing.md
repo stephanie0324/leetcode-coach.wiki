@@ -1,14 +1,25 @@
-<!-- Wiki Navigation -->
-[🏠 Home](Home) | [📚 All Topics](Learning-Dashboard) | [📊 Progress](Learning-Progress)
+# Arrays & Hashing
 
-**Current Topic:** Arrays & Hashing
+*Complete guide with problems, concepts, and your progress*
+
+[🏠 Back to Dashboard](Home) | [📊 All Topics](#)
+
+
 
 ---
 
-**Arrays Hashing:** **📖 Overview** | [📝 Sessions](Arrays-Hashing-Sessions) | [🧠 Concepts](Arrays-Hashing-Concepts)
+## 📊 Your Progress
 
+| Metric | Value |
+|--------|--------|
+| **Mastery Level** | 0% ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
+| **Problems Solved** | 0 / 1 |
+| **Practice Sessions** | 0 |
+| **Last Practiced** | Not yet practiced |
 
-# Arrays & Hashing
+---
+
+## 📖 Overview & Key Concepts
 
 **Topic Category**: Fundamental Data Structures
 **Difficulty Range**: Easy to Hard
@@ -253,3 +264,159 @@ for num in arr:
 **Advanced Path:** Sliding Window Maximum → Subarray Sum Equals K
 
 Use `coach practice arrays-hashing` to start your focused practice session!
+
+# Arrays & Hashing - Key Concepts & Patterns
+
+*Dynamic knowledge base updated from practice sessions*
+
+---
+
+## Hash Map Patterns
+*Last Updated: Not yet practiced*
+
+### Complement Search Pattern
+**When to Use:**
+- Finding pairs that sum to target
+- "Two Sum" style problems
+- Need to check if specific value exists
+
+**Implementation Template:**
+```python
+seen = {}
+for i, value in enumerate(arr):
+    complement = target - value
+    if complement in seen:
+        return [seen[complement], i]  # Found pair
+    seen[value] = i
+```
+
+**Problems Practiced:**
+- *None yet - start practicing to build this list*
+
+**Key Insights:**
+- *Insights will be added from practice sessions*
+
+---
+
+## Two Pointers Pattern
+*Last Updated: Not yet practiced*
+
+### Convergent Pointers
+**When to Use:**
+- Array is sorted
+- Looking for pairs with specific sum
+- Palindrome checking
+
+**Implementation Template:**
+```python
+left, right = 0, len(arr) - 1
+while left < right:
+    current_sum = arr[left] + arr[right]
+    if current_sum == target:
+        return [left, right]
+    elif current_sum < target:
+        left += 1
+    else:
+        right -= 1
+```
+
+**Problems Practiced:**
+- *None yet*
+
+---
+
+## Sliding Window Pattern
+*Last Updated: Not yet practiced*
+
+### Fixed Window
+**When to Use:**
+- Fixed subarray size problems
+- "Maximum sum of k elements"
+
+**Variable Window:**
+**When to Use:**
+- "Longest substring with..."
+- Dynamic subarray problems
+
+**Problems Practiced:**
+- *None yet*
+
+---
+
+## Frequency Counting
+*Last Updated: Not yet practiced*
+
+### Counter Pattern
+**When to Use:**
+- Finding duplicates
+- Most/least frequent elements
+- Anagram detection
+
+**Problems Practiced:**
+- *None yet*
+
+---
+
+*This knowledge base will grow and evolve as you practice more problems. Each session will add insights and strengthen your pattern recognition.*
+
+---
+
+## 💡 Problems in This Topic
+
+### Two Sum
+Practice problem
+
+### Contains Duplicate
+Practice problem
+
+
+---
+
+## 📝 Your Practice Sessions
+
+# Arrays & Hashing - Practice Session Notes
+
+*Auto-generated practice log. Personal insights and AI feedback from each session.*
+
+---
+
+## Session Template
+*This template will be used for each practice session*
+
+### [Date] - [Problem Name]
+**Time**: X minutes | **Result**: ✅ Solved / ❌ Need Review | **Approach**: [Method Used]
+
+#### Solution Summary
+- Brief description of approach used
+- Key algorithmic insight
+- Time/space complexity achieved
+
+#### AI Feedback Highlights
+- ✅ What worked well
+- ⚠️ Areas for improvement
+- 🚀 Optimization suggestions
+
+#### Personal Reflection
+- What was challenging about this problem?
+- What did I learn or realize?
+- Similar problems I've seen before
+- Patterns I should remember
+
+#### Related Concepts
+- Algorithms/patterns used
+- Connection to other problems
+- Topics to study further
+
+---
+
+*Your practice sessions will be automatically logged here when you use `coach judge [problem]`*
+
+---
+
+## 🎯 Next Steps
+
+🎯 **Start practicing!** Use `coach practice arrays-hashing` to begin with your first problem.
+
+---
+
+*This page updates automatically when you practice problems in this topic*

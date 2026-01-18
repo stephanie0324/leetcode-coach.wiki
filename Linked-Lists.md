@@ -1,14 +1,25 @@
-<!-- Wiki Navigation -->
-[🏠 Home](Home) | [📚 All Topics](Learning-Dashboard) | [📊 Progress](Learning-Progress)
+# Linked & Lists
 
-**Current Topic:** Linked & Lists
+*Complete guide with problems, concepts, and your progress*
+
+[🏠 Back to Dashboard](Home) | [📊 All Topics](#)
+
+
 
 ---
 
-**Linked Lists:** **📖 Overview** | [📝 Sessions](Linked-Lists-Sessions) | [🧠 Concepts](Linked-Lists-Concepts)
+## 📊 Your Progress
 
+| Metric | Value |
+|--------|--------|
+| **Mastery Level** | 0% ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
+| **Problems Solved** | 1 / 1 |
+| **Practice Sessions** | 1 |
+| **Last Practiced** | January 18, 2026 |
 
-# Linked Lists
+---
+
+## 📖 Overview & Key Concepts
 
 **Topic Category**: Linear Data Structures
 **Difficulty Range**: Easy to Hard
@@ -362,3 +373,180 @@ if current.next:
 **Advanced Path:** Reverse Nodes in k-Group → Copy List with Random Pointer
 
 Use `coach practice linked-lists` to start your focused practice session!
+
+# Linked Lists - Key Concepts & Patterns
+
+*Dynamic knowledge base updated from practice sessions*
+
+---
+
+## Reversal Pattern
+*Last Updated: Not yet practiced*
+
+### Iterative Reversal
+**When to Use:**
+- Need to reverse entire list or portion of list
+- Prefer O(1) space complexity
+
+**Three-Pointer Technique:**
+```python
+def reverse_list(head):
+    prev = None
+    current = head
+
+    while current:
+        next_temp = current.next  # Save next
+        current.next = prev       # Reverse pointer
+        prev = current           # Move prev forward
+        current = next_temp      # Move current forward
+
+    return prev  # prev is new head
+```
+
+**Key Points:**
+- Always save the next pointer before breaking the link
+- prev becomes the new head after traversal
+- Handle empty list (return None) and single node (return head) cases
+
+**Problems Practiced:**
+- *None yet - start practicing to build this list*
+
+**Common Mistakes to Watch:**
+- *Insights will be added from practice sessions*
+
+---
+
+## Two Pointers Pattern
+*Last Updated: Not yet practiced*
+
+### Fast/Slow Pointers (Floyd's Algorithm)
+**When to Use:**
+- Find middle of linked list
+- Detect cycles
+- Find nth node from end (with some modification)
+
+**Standard Implementation:**
+```python
+def find_middle(head):
+    slow = fast = head
+    while fast and fast.next:
+        slow = slow.next        # Move 1 step
+        fast = fast.next.next   # Move 2 steps
+    return slow  # slow points to middle
+```
+
+**Cycle Detection:**
+```python
+def has_cycle(head):
+    slow = fast = head
+    while fast and fast.next:
+        slow = slow.next
+        fast = fast.next.next
+        if slow == fast:
+            return True
+    return False
+```
+
+**Problems Practiced:**
+- *None yet*
+
+**Key Insights:**
+- *Insights will be added from practice sessions*
+
+---
+
+## Distance Pointers Pattern
+*Last Updated: Not yet practiced*
+
+### N-Distance Technique
+**When to Use:**
+- Find nth node from end
+- Remove nth node from end
+- Check if two pointers are at specific distance
+
+**Implementation:**
+```python
+def find_nth_from_end(head, n):
+    first = second = head
+
+    # Move first pointer n steps ahead
+    for _ in range(n):
+        if not first:  # List shorter than n
+            return None
+        first = first.next
+
+---
+
+## 💡 Problems in This Topic
+
+### Reverse Linked List
+Practice problem
+
+### Merge Two Sorted Lists
+Practice problem
+
+
+---
+
+## 📝 Your Practice Sessions
+
+# Linked Lists - Practice Session Notes
+
+*Auto-generated practice log. Personal insights and AI feedback from each session.*
+
+### 2026-01-18 - Reverse Linked List
+**Time**: Unknown | **Result**: ✅ Solved | **Approach**: Recursion, Iteration
+
+#### Solution Summary
+- Implemented using recursion, iteration approach
+- Code length: 251 words, 83 lines
+
+#### AI Feedback Highlights
+- 1. ✅ What's correct about this solution:
+- 2. ⚠️ Edge cases or issues:
+- 3. 🚀 Optimization suggestions:
+
+#### Personal Reflection
+*Add your thoughts here: What was challenging? What did you learn?*
+
+#### Related Concepts
+- Patterns: recursion, iteration
+- Topic: Linked & Lists
+
+---
+
+
+---
+
+## Session Template
+*This template will be used for each practice session*
+
+### [Date] - [Problem Name]
+**Time**: X minutes | **Result**: ✅ Solved / ❌ Need Review | **Approach**: [Iterative/Recursive/Two-Pointer]
+
+#### Solution Summary
+- Approach used (iterative vs recursive)
+- Key pointer manipulation techniques
+- Edge cases handled
+- Time/space complexity achieved
+
+#### AI Feedback Highlights
+- ✅ What worked well in pointer manipulation
+- ⚠️ Potential null pointer issues or edge cases missed
+- 🚀 More elegant or efficient approaches
+
+#### Personal Reflection
+- Which part of pointer manipulation was tricky?
+- Did I remember to handle edge cases (empty list, single node)?
+- How did I visualize the problem?
+- What pattern did this problem follow?
+
+---
+
+## 🎯 Next Steps
+
+📚 **Keep practicing basics** - Focus on understanding core patterns. You're making progress!
+
+---
+
+*This page updates automatically when you practice problems in this topic*

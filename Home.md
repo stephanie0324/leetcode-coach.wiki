@@ -1,12 +1,12 @@
-# 🎯 LeetCode Coach Learning Dashboard
+# 🎯 LeetCode Coach - Learning Dashboard
 
-*Your personal learning wiki - auto-generated from practice sessions*
+*Your personal coding interview preparation wiki*
 
-**Last Updated:** January 18, 2026 at 12:13 PM
+**Last Updated:** January 18, 2026
 
 ---
 
-## 📈 Overall Progress
+## 📊 Your Progress
 
 | Metric | Value |
 |--------|--------|
@@ -19,41 +19,27 @@
 
 ## 📚 Learning Topics
 
-| Topic | Solved | Mastery | Progress |
-|-------|---------|---------|----------|
-| [Arrays & Hashing](Arrays-Hashing) | 0/1 | 0% | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
-| [Linked & Lists](Linked-Lists) | 1/1 | 0% | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
-| [Stacks & Queues](Stacks-Queues) | 0/0 | 0% | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
-| [Trees & Graphs](Trees-Graphs) | 0/0 | 0% | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
-| [Dynamic & Programming](Dynamic-Programming) | 0/0 | 0% | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
-| [Sorting & Searching](Sorting-Searching) | 0/0 | 0% | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
-| [Greedy & Algorithms](Greedy-Algorithms) | 0/0 | 0% | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
-| [Backtracking](Backtracking) | 0/0 | 0% | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ |
+| Topic | Status |
+|-------|--------|
+| **[Arrays & Hashing](Arrays-Hashing)** | Ready to start! |
+| **[Linked & Lists](Linked-Lists)** | In progress (1/1 solved) |
+| **[Stacks & Queues](Stacks-Queues)** | Ready to start! |
+| **[Trees & Graphs](Trees-Graphs)** | Ready to start! |
+| **[Dynamic & Programming](Dynamic-Programming)** | Ready to start! |
+| **[Sorting & Searching](Sorting-Searching)** | Ready to start! |
+| **[Greedy & Algorithms](Greedy-Algorithms)** | Ready to start! |
+| **[Backtracking](Backtracking)** | Ready to start! |
 
 ---
 
-## 🎯 Quick Navigation
+## 🚀 Quick Start
 
-### By Difficulty
-- [🟢 Easy Problems](Learning-Progress#easy)
-- [🟡 Medium Problems](Learning-Progress#medium)
-- [🔴 Hard Problems](Learning-Progress#hard)
-
-### By Pattern
-- [🔄 Two Pointers](Two-Pointers-Pattern)
-- [📊 Sliding Window](Sliding-Window-Pattern)
-- [🌳 Tree Traversal](Tree-Traversal-Pattern)
-- [⚡ Dynamic Programming](Dynamic-Programming-Pattern)
+1. **Pick a topic** from the list above
+2. **Click the topic** to see overview, problems, and your progress
+3. **Practice with CLI:** `coach practice <topic>`
+4. **Get feedback:** `coach judge <problem-file>`
+5. **Watch your progress** update automatically!
 
 ---
 
-## 📖 How to Use This Wiki
-
-1. **Start with a topic overview** to understand key concepts
-2. **Review session notes** to see your progress and AI feedback
-3. **Study concept guides** for in-depth pattern explanations
-4. **Track your progress** on the [Learning Progress](Learning-Progress) page
-
----
-
-*This wiki is automatically updated when you practice with `coach judge [problem]`*
+*This dashboard updates automatically when you practice problems*
