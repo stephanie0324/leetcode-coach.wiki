@@ -73,14 +73,6 @@ while left < right:
         right -= 1
 ```
 
-
-
----
-
-## 💡 Problems in This Topic
-
-*No problems available yet.*
-
 ---
 
 ## 📝 Your Practice Sessions
@@ -135,6 +127,10 @@ The **hash map approach is already optimal** for this problem.
 ### Personal Learning Notes
 - Since I need to return the indices, sorting will create new index
 - When sorting is not allowed, hash map is a good way to approach
+
+</details>
+
+---
 
 ---
 

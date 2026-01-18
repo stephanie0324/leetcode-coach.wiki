@@ -88,14 +88,6 @@ while fast and fast.next:
 return False
 ```
 
-
-
----
-
-## 💡 Problems in This Topic
-
-*No problems available yet.*
-
 ---
 
 ## 📝 Your Practice Sessions
