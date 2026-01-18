@@ -21,7 +21,7 @@
 
 | Topic | Status |
 |-------|--------|
-| **[Arrays & Hashing](Arrays-Hashing)** | Ready to start! |
+| **[Arrays & Hashing](Arrays-Hashing)** | In progress (1/1 solved) |
 | **[Linked & Lists](Linked-Lists)** | In progress (1/1 solved) |
 | **[Stacks & Queues](Stacks-Queues)** | Ready to start! |
 | **[Trees & Graphs](Trees-Graphs)** | Ready to start! |
